@@ -54,7 +54,7 @@ export const SITE: SiteConfig = {
     {
       "icon": "smartphone",
       "title": "Direto da App Store",
-      "desc": "Use Smarters Player Lite, GSE Smart IPTV ou UHF — aplicativos verificados, rápidos e seguros no iOS."
+      "desc": "Use Smarters Player Lite, GSE Smart IPTV ou UHF, aplicativos verificados, rápidos e seguros no iOS."
     },
     {
       "icon": "tv",
