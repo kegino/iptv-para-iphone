@@ -8,7 +8,7 @@ export const SITE: SiteConfig = {
   "shortName": "IPTViPhone",
   "tagline": "IPTV para iPhone, iPad e Apple TV via App Store com AirPlay em 4K",
   "homeTitle": "IPTV para iPhone e iPad: Apps da App Store e AirPlay em 4K",
-  "homeDescription": "Assista IPTV no iPhone e iPad sem jailbreak usando apps oficiais da App Store (Smarters Player Lite, GSE, UHF) com suporte a AirPlay para Apple TV. Teste grátis no WhatsApp.",
+  "homeDescription": "IPTV para iPhone e iPad sem jailbreak com apps da App Store (Smarters Lite, UHF) e suporte a AirPlay para Apple TV. Peça seu teste grátis no WhatsApp.",
   "themeColor": "#140914",
   "layoutVariant": "split",
   "whatsappPhone": "5562982658713",
