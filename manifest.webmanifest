@@ -1,0 +1,18 @@
+{
+  "name": "IPTVpara iPhone — IPTV para iPhone",
+  "short_name": "IPTVpara iPhone",
+  "description": "IPTV para iPhone: assista canais ao vivo, filmes, séries e futebol no iPhone com apps da App Store. Teste grátis e instalação guiada pelo WhatsApp.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
