@@ -1,19 +1,18 @@
-import imgSemTravar from "@/assets/blog/iptv-sem-travar.webp";
-import imgComoEscolher from "@/assets/blog/como-escolher.webp";
-import imgSmartTv from "@/assets/blog/smart-tv.webp";
-import imgFutebol from "@/assets/blog/futebol.webp";
-import imgGuiaIptv from "@/assets/blog/guia-iptv.webp";
-import imgAppsIptv from "@/assets/blog/apps-iptv.webp";
-import imgIptv4k from "@/assets/blog/iptv-4k.webp";
-import imgIptvAndroid from "@/assets/blog/iptv-android.webp";
-import imgIptvLegal from "@/assets/blog/iptv-legal.webp";
-import imgIptvVsStreaming from "@/assets/blog/iptv-vs-streaming.webp";
-import imgPagamentoSeguro from "@/assets/blog/pagamento-seguro.webp";
+import imgPost0 from "@/assets/blog/apps-iptv-para-iphone-app-store.webp";
+import imgPost1 from "@/assets/blog/iptv-iphone-airplay.webp";
+import imgPost2 from "@/assets/blog/iptv-iphone-sem-app.webp";
+import imgPost3 from "@/assets/blog/iptv-iphone-travando.webp";
+import imgPost4 from "@/assets/blog/iptv-iphone-vs-android.webp";
+import imgPost5 from "@/assets/blog/iptv-no-iphone-como-configurar.webp";
+import imgPost6 from "@/assets/blog/iptv-no-iphone-dados-moveis.webp";
+import imgPost7 from "@/assets/blog/iptv-no-iphone-e-no-ipad.webp";
+import imgPost8 from "@/assets/blog/iptv-no-iphone-guia-completo.webp";
+import imgPost9 from "@/assets/blog/iptv-no-iphone-ios-antigo.webp";
 import type { BlogPost } from "./types";
 
 export const POSTS: BlogPost[] = [
 {
-  "image": imgIptvAndroid,
+  "image": imgPost0,
   "slug": "apps-iptv-para-iphone-app-store",
   "title": "Apps de IPTV para iPhone na App Store: como escolher",
   "seoTitle": "Apps de IPTV para iPhone na App Store: como escolher | Blog IPTV para iPhone",
@@ -100,7 +99,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost1,
   "slug": "iptv-iphone-airplay",
   "title": "IPTV no iPhone com AirPlay: como assistir na TV",
   "seoTitle": "IPTV no iPhone com AirPlay: como assistir na TV | Blog IPTV para iPhone",
@@ -169,7 +168,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost2,
   "slug": "iptv-iphone-sem-app",
   "title": "IPTV no iPhone sem app: é possível?",
   "seoTitle": "IPTV no iPhone sem app: é possível? | Blog IPTV para iPhone",
@@ -248,7 +247,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost3,
   "slug": "iptv-iphone-travando",
   "title": "IPTV no iPhone travando: causas e soluções",
   "seoTitle": "IPTV no iPhone travando: causas e soluções | Blog IPTV para iPhone",
@@ -327,7 +326,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost4,
   "slug": "iptv-iphone-vs-android",
   "title": "IPTV no iPhone vs Android: diferenças práticas",
   "seoTitle": "IPTV no iPhone vs Android: diferenças práticas | Blog IPTV para iPhone",
@@ -402,7 +401,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost5,
   "slug": "iptv-no-iphone-como-configurar",
   "title": "Como configurar IPTV no iPhone passo a passo",
   "seoTitle": "Como configurar IPTV no iPhone passo a passo | Blog IPTV para iPhone",
@@ -487,7 +486,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost6,
   "slug": "iptv-no-iphone-dados-moveis",
   "title": "IPTV no iPhone com dados móveis: consumo e economia",
   "seoTitle": "IPTV no iPhone com dados móveis: consumo e economia | Blog IPTV para iPhone",
@@ -571,7 +570,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost7,
   "slug": "iptv-no-iphone-e-no-ipad",
   "title": "IPTV no iPhone e no iPad: como usar nos dois",
   "seoTitle": "IPTV no iPhone e no iPad: como usar nos dois | Blog IPTV para iPhone",
@@ -658,7 +657,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost8,
   "slug": "iptv-no-iphone-guia-completo",
   "title": "IPTV no iPhone: guia completo para começar",
   "seoTitle": "IPTV no iPhone: guia completo para começar | Blog IPTV para iPhone",
@@ -727,7 +726,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost9,
   "slug": "iptv-no-iphone-ios-antigo",
   "title": "IPTV no iPhone antigo: funciona no iOS mais antigo?",
   "seoTitle": "IPTV no iPhone antigo: funciona no iOS mais antigo? | Blog IPTV para iPhone",
