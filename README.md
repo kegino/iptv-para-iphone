@@ -15,7 +15,7 @@ Site estático de **iptv para iphone**, com teste grátis e ativação pelo What
 
 - `index.html` — Home
 - `planos/`, `como-funciona/`, `teste/`, `faq/` (8+ perguntas, Schema FAQPage)
-- `blog/` + 2 artigos completos + 3 rascunhos com estrutura pronta (marcados como RASCUNHO)
+- `blog/` + 10 artigos completos
 - `iptv-para-iphone-como-instalar/`, `melhor-app-iptv-iphone/`
 - `contato/`, `politica-de-privacidade/`, `termos-de-uso/`
 - `assets/css/style.css` (único CSS), `assets/js/main.js` (menu mobile + acordeão FAQ)
@@ -53,4 +53,4 @@ docker run -p 8080:80 iptv-para-iphone
 4. Solicite a indexação da home e das páginas principais e acompanhe erros de rastreamento e de dados estruturados (FAQPage, Organization, WebSite, BreadcrumbList).
 5. Valide o JSON-LD das páginas com FAQ no validador de resultados ricos do Google antes de publicar.
 
-## Pendências marcadas com `Confirme no WhatsApp antes de assinar.` no site indicam dado real que falta e não foi inventado: depoimentos/avaliações, velocidade mínima recomendada, telas simultâneas, grade exata de canais, formas de pagamento, prazo de ativação, cancelamento/reembolso, e-mail, horário de atendimento e dados de LGPD (DPO). Completar antes de divulgar como definitivo.
+## Dados confirmados: teste grátis de 5 horas; 2 telas simultâneas em todos os planos; atendimento 24h/7 dias pelo WhatsApp; pagamento via Pix e cartão; 100 Mbps já são suficientes para assistir. Contato apenas pelo WhatsApp, sem e-mail. Pendências reais: depoimentos (só entram depoimentos reais, com nome e aparelho), grade exata de canais e dados de LGPD (DPO).
