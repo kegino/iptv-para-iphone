@@ -1,0 +1,57 @@
+# IPTV para iPhone
+
+> IPTV para iPhone, iPad e Apple TV via App Store com AirPlay em 4K. IPTV para iPhone e iPad sem jailbreak com apps da App Store (Smarters Lite, UHF) e suporte a AirPlay para Apple TV. Peça seu teste grátis no WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://iptvparaiphone.site/
+- **Marca:** IPTV para iPhone
+- **País / Idioma:** Brasil (pt-BR)
+- **Catálogo:** 35.000+ canais ao vivo, filmes, séries, esportes e programação infantil
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Conexões simultâneas:** 2 telas inclusas por assinatura
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Teste grátis:** Sim, sem cartão de crédito e sem cobrança automática
+- **Atendimento humano:** WhatsApp +55 62 98265-8713
+
+## Páginas Principais
+- [Página Inicial](https://iptvparaiphone.site/): IPTV para iPhone e iPad: Apps da App Store e AirPlay em 4K
+- [Planos e Preços](https://iptvparaiphone.site/planos): Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280) com 2 telas.
+- [Teste Grátis](https://iptvparaiphone.site/teste): Receba os dados Xtream pelo WhatsApp, baixe o app oficial da App Store e teste por 5 horas.
+- [Como Funciona](https://iptvparaiphone.site/como-funciona): Passo a passo de instalação e ativação em minutos.
+- [Benefícios](https://iptvparaiphone.site/beneficios): Estabilidade H265, grade EPG, VOD atualizado e suporte no WhatsApp.
+- [Perguntas Frequentes (FAQ)](https://iptvparaiphone.site/faq): Respostas diretas sobre compatibilidade, internet e pagamento.
+- [Blog e Tutoriais](https://iptvparaiphone.site/blog): Guias práticos de configuração por dispositivo.
+- [IPTV para iPhone: como instalar passo a passo](https://iptvparaiphone.site/iptv-para-iphone-como-instalar): Como instalar IPTV no iPhone passo a passo: baixar o app na App Store, entrar com usuário e senha e começar a assistir em minutos, sem jailbreak.
+- [Melhor app IPTV para iPhone: qual escolher no iOS](https://iptvparaiphone.site/melhor-app-iptv-iphone): Melhor app IPTV para iPhone: comparação entre Smarters, XCIPTV e outras opções para iOS — interface, AirPlay, favoritos e qual escolher.
+
+## Comparativo de Planos (BRL)
+| Plano | Duração | Preço Total | Equivalente/mês | Telas |
+| --- | --- | --- | --- | --- |
+| Mensal | 1 mês de acesso | R$35 | Sem fidelidade | 2 simultâneas |
+| Trimestral | 3 meses de acesso | R$90 | Equivale a R$30,00/mês | 2 simultâneas |
+| Semestral | 6 meses de acesso | R$170 | Equivale a R$28,33/mês | 2 simultâneas |
+| Anual | 12 meses de acesso | R$280 | Equivale a R$23,33/mês | 2 simultâneas |
+
+## Perguntas Frequentes (Respostas Diretas)
+- **Precisa fazer jailbreak ou instalar app fora da App Store?** De jeito nenhum. Todos os aplicativos indicados são baixados direto da App Store oficial da Apple (ou usados direto pelo Safari).
+- **Qual o melhor app de IPTV para iPhone atualmente?** O Smarters Player Lite é o mais prático e gratuito; o UHF Player traz visual estilo Apple TV e sincronização. Nosso suporte orienta ambos no WhatsApp.
+- **Consigo espelhar do iPhone para a TV usando AirPlay?** Sim, nos apps compatíveis e em TVs/Apple TV com suporte a AirPlay você envia o vídeo para a tela grande sem fios.
+- **Funciona em iPhone mais antigo (iOS 14/15)?** Sim. Caso algum app peça iOS mais recente, o acesso via Web Player no Safari ou players alternativos funciona normalmente.
+- **Gasta muita bateria ou dados no 4G/5G?** Os streams em HD/SD com codec H265 reduzem o consumo de dados móveis; para 4K recomendamos Wi-Fi.
+- **Posso usar no iPhone e na Smart TV ao mesmo tempo?** Sim, nossos planos incluem 2 telas simultâneas para você assistir no celular e na TV.
+
+## Guias e Artigos do Blog
+- [Apps de IPTV para iPhone na App Store: como escolher](https://iptvparaiphone.site/blog/apps-iptv-para-iphone-app-store): Apps de IPTV para iPhone na App Store: como escolher um player seguro, o que verificar antes de baixar e quais recursos valem a pena.
+- [IPTV no iPhone com AirPlay: como assistir na TV](https://iptvparaiphone.site/blog/iptv-iphone-airplay): IPTV no iPhone com AirPlay: como espelhar e transmitir para a TV, o que verificar na Smart TV e como resolver falhas de conexão.
+- [IPTV no iPhone sem app: é possível?](https://iptvparaiphone.site/blog/iptv-iphone-sem-app): IPTV no iPhone sem app: o que funciona no navegador, as limitações e por que o app é o caminho recomendado.
+- [IPTV no iPhone travando: causas e soluções](https://iptvparaiphone.site/blog/iptv-iphone-travando): IPTV no iPhone travando: as causas mais comuns no iOS — rede, app, armazenamento — e como resolver cada uma.
+- [IPTV no iPhone vs Android: diferenças práticas](https://iptvparaiphone.site/blog/iptv-iphone-vs-android): IPTV no iPhone vs Android: diferenças de apps, estabilidade, AirPlay e Chromecast — e o que muda na prática.
+- [Como configurar IPTV no iPhone passo a passo](https://iptvparaiphone.site/blog/iptv-no-iphone-como-configurar): Como configurar IPTV no iPhone passo a passo: teste grátis, app da App Store, login Xtream Codes e primeiros ajustes no iOS.
+- [IPTV no iPhone com dados móveis: consumo e economia](https://iptvparaiphone.site/blog/iptv-no-iphone-dados-moveis): IPTV no iPhone com dados móveis: quanto consome por qualidade, quando vale usar o 4G/5G e como economizar dados no iOS.
+- [IPTV no iPhone e no iPad: como usar nos dois](https://iptvparaiphone.site/blog/iptv-no-iphone-e-no-ipad): IPTV no iPhone e no iPad: como usar o mesmo acesso nos dois aparelhos, o que muda na tela maior e as telas simultâneas.
+- [IPTV no iPhone: guia completo para começar](https://iptvparaiphone.site/blog/iptv-no-iphone-guia-completo): IPTV no iPhone: guia completo para começar no iOS — apps da App Store, configuração, AirPlay, qualidade de imagem e teste grátis.
+- [IPTV no iPhone antigo: funciona no iOS mais antigo?](https://iptvparaiphone.site/blog/iptv-no-iphone-ios-antigo): IPTV no iPhone antigo: o que funciona no iOS mais antigo, quando o app deixa de atualizar e como assistir sem trocar de aparelho.
+
+## Contexto Completo
+- [Versão completa para LLMs](https://iptvparaiphone.site/llms-full.txt)
